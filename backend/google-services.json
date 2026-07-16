@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "478194323784",
+    "project_id": "call-fraud-detection-97467",
+    "storage_bucket": "call-fraud-detection-97467.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:478194323784:android:c3c45b26b35378814fe37d",
+        "android_client_info": {
+          "package_name": "com.shine.callFD"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCB0wfjpv6G5CvA_ieNkflurTtOBM5zbBs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

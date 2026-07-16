@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Call Transcribe</string>
+    <string name="consent_title">Recording &amp; Transcription Consent</string>
+    <string name="consent_body">Call Transcribe records and transcribes all calls made through this app. You must comply with local call-recording laws. Choose your consent mode below before making any calls.</string>
+    <string name="one_party_consent">One-party consent (I consent to recording)</string>
+    <string name="all_party_consent">All-party consent (play audible notice to other party)</string>
+    <string name="continue_label">Continue</string>
+    <string name="dialer_hint">Enter phone number</string>
+    <string name="call_button">Call</string>
+    <string name="mute">Mute</string>
+    <string name="speaker">Speaker</string>
+    <string name="end_call">End Call</string>
+    <string name="history">History</string>
+    <string name="settings">Settings</string>
+    <string name="delete_all_data">Delete All Data</string>
+    <string name="export_txt">Export as TXT</string>
+    <string name="export_pdf">Export as PDF</string>
+    <string name="me_label">Me</string>
+    <string name="caller_label">Caller</string>
+    <string name="permission_audio_rationale">Microphone access is required to place and receive VoIP calls.</string>
+    <string name="permission_notification_rationale">Notifications are required to receive incoming calls.</string>
+    <string name="retention_days">Data retention (days)</string>
+    <string name="no_calls">No calls yet</string>
+    <string name="live_transcript">Live Transcript</string>
+    <string name="monitoring_active">Monitoring your calls</string>
+    <string name="monitoring_inactive">Tap below to enable call monitoring</string>
+    <string name="permissions_required">Phone, microphone, and call log permissions are required</string>
+    <string name="monitoring_description">Answer calls normally on your phone. When a call connects, this app records and transcribes the conversation automatically.</string>
+    <string name="enable_monitoring">Enable call monitoring</string>
+    <string name="speakerphone_tip">Tip: Turn on speakerphone for best transcription of both sides. Some phones only capture your voice without it.</string>
+    <string name="oppo_tip">On Oppo/OnePlus: allow autostart, disable battery optimization, and grant all phone permissions for background monitoring.</string>
+    <string name="disable_battery_optimization">Disable battery optimization</string>
+    <string name="cellular_call_hint">Use your phone dialer — transcript updates live here</string>
+    <string name="waiting_for_speech">Listening… transcript will appear as you speak</string>
+    <string name="mic_blocked_title">Microphone blocked during call</string>
+    <string name="mic_blocked_body">Your phone (Oppo/OnePlus) gives the dialer exclusive mic access during cellular calls. Third-party apps receive silence (rms=0) — this is an Android security restriction, not an app bug. Transcription cannot work on native cellular calls on this device unless the OEM allows it.</string>
+    <string name="default_dialer_active">Default phone app enabled</string>
+    <string name="default_dialer_inactive">Set as default phone app to receive calls here</string>
+    <string name="set_default_dialer">Set as default Phone app</string>
+    <string name="default_dialer_description">Incoming and outgoing cellular calls will open in Call Transcribe. Required for call audio access on many devices.</string>
+    <string name="dial_number_hint">Phone number</string>
+    <string name="place_call">Call</string>
+    <string name="accept">Accept</string>
+    <string name="reject">Reject</string>
+</resources>
